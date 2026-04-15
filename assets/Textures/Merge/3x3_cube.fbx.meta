@@ -1,0 +1,78 @@
+{
+  "ver": "2.3.14",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "0eabcde5-ca32-4581-82fe-a7d581e83faf",
+  "files": [],
+  "subMetas": {
+    "bb950": {
+      "importer": "gltf-mesh",
+      "uuid": "0eabcde5-ca32-4581-82fe-a7d581e83faf@bb950",
+      "displayName": "",
+      "id": "bb950",
+      "name": "Box033.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 8
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dbb07": {
+      "importer": "gltf-scene",
+      "uuid": "0eabcde5-ca32-4581-82fe-a7d581e83faf@dbb07",
+      "displayName": "",
+      "id": "dbb07",
+      "name": "3x3_cube.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "0eabcde5-ca32-4581-82fe-a7d581e83faf@bb950"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "0eabcde5-ca32-4581-82fe-a7d581e83faf@dbb07"
+      ]
+    }
+  }
+}
